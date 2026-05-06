@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Gabaritando Química</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <div class="login-container">
+        <div class="login-card">
+            <div class="brand">
+                <h1>Gabaritando</h1>
+                <span>Faça login para continuar</span>
+            </div>
+            <form id="login-form">
+                <label for="email">E-mail</label>
+                <input id="email" type="email" required placeholder="seu@exemplo.com">
+
+                <label for="password">Senha</label>
+                <input id="password" type="password" required placeholder="Senha">
+
+                <button type="submit" id="login-button">Entrar</button>
+                <button type="button" id="signup-button" class="secondary-button">Criar conta</button>
+            </form>
+            <div id="message" class="message"></div>
+        </div>
+    </div>
+
+    <script type="module" src="login.js"></script>
+</body>
+</html>
