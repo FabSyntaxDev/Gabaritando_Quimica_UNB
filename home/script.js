@@ -6,17 +6,12 @@ const courses = [
         icon: "🧪"
     },
     {
-        id: "ui-ux-design",
-        title: "Design de Interface (UI/UX)",
-        category: "Design",
-        icon: "🎨"
+        id: "Quimica_UNB_2",
+        title: "Quimica_Nivel_2",
+        category: "Quimica 2",
+        icon: "👨🏻‍🔬"
     },
-    {
-        id: "cyber-security",
-        title: "Segurança da Informação",
-        category: "Segurança",
-        icon: "🔒"
-    }
+
 ];
 
 function renderCourses() {
